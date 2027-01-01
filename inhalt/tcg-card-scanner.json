@@ -1,0 +1,122 @@
+{
+ "faq": [
+  [
+   "Warum wird meine Karte nicht erkannt?",
+   "Leg sie auf einen einfarbigen Untergrund, sorg für gutes Licht und vermeide Spiegelungen. Nimm sie dafür am besten aus der Hülle."
+  ],
+  [
+   "Was ist der Unterschied zwischen den beiden Scan-Arten?",
+   "Mit der Live-Kamera erkennst du schnell mehrere Karten nacheinander. Beim Einzelscan machst du ein Foto, das eine KI auswertet."
+  ],
+  [
+   "Wie genau sind die Preise?",
+   "Sie sind Richtwerte aus Online-Marktplätzen. Was du wirklich bekommst, hängt vom Zustand und von der Nachfrage ab."
+  ],
+  [
+   "Brauche ich Internet?",
+   "Ja, zum Erkennen der Karten und für aktuelle Preise."
+  ],
+  [
+   "Wie stelle ich meinen Kauf auf einem neuen Gerät wieder her?",
+   "Melde dich mit demselben Apple Account an, öffne in der App die Premium-Ansicht und tippe auf „Käufe wiederherstellen“."
+  ],
+  [
+   "Wie kündige ich mein Abo?",
+   "Öffne auf dem iPhone die Einstellungen, tippe auf deinen Namen und dann auf „Abonnements“. Dort kannst du kündigen."
+  ]
+ ],
+ "produkt": {
+  "de": "Premium",
+  "en": "Premium"
+ },
+ "privacy": {
+  "de": {
+   "stand": "Stand: 1. Januar 2027",
+   "kurz": [
+    [
+     "Welche Daten?",
+     "Kartenfotos, Anfragen zu Karten und Feedback, das du abschickst."
+    ],
+    [
+     "Wofür?",
+     "Um Karten zu erkennen, Preise zu zeigen und die App zu verbessern."
+    ],
+    [
+     "Wer bekommt sie?",
+     "Mein Server in Deutschland, OpenAI oder Google, Supabase und Dienste für Preise. Käufe laufen über Apple."
+    ]
+   ],
+   "teile": [
+    "verantwortlicher",
+    [
+     "Was an die KI geht",
+     "<p>Beim Einzelscan schickt die App dein Foto zur Auswertung. Beim Scannen mit der Live-Kamera wird kein Foto an die KI geschickt.</p>{ki}"
+    ],
+    [
+     "Live-Scan und Kartendatenbank",
+     "<p>Die Kartendatenbank liegt bei Supabase auf einem Server in Schweden. Beim Live-Scan berechnet dein Gerät aus dem Kamerabild eine Reihe von Zahlen und schickt nur diese an die Datenbank, um die passende Karte zu finden. Das Bild selbst bleibt auf deinem Gerät.</p><p>Auch Kartendaten und Kartenbilder lädt die App von dort. Supabase erhält dabei deine IP-Adresse und erfährt, welche Karten abgefragt werden. Rechtsgrundlage ist Art. 6 Abs. 1 Buchst. b DSGVO. Mehr dazu steht in der <a href=\"https://supabase.com/privacy\" hreflang=\"en\">Datenschutzerklärung von Supabase</a> (Englisch).</p>"
+    ],
+    [
+     "Feedback",
+     "<p>Schickst du mir in der App Feedback, speichere ich deinen Text und die Gründe, die du ausgewählt hast, in der Datenbank bei Supabase. Dein Name und deine E-Mail-Adresse gehören nicht dazu. Schreib sie bitte auch nicht in den Text.</p><p>Das Feedback ist freiwillig. Ich nutze es, um die App zu verbessern. Rechtsgrundlage ist Art. 6 Abs. 1 Buchst. f DSGVO. Ich lösche es nach 12 Monaten.</p>"
+    ],
+    [
+     "Preise und Wechselkurse",
+     "<p>Kartensets und Preisverläufe lädt die App über RapidAPI, Wechselkurse über ExchangeRate-API. Beide Dienste erhalten deine IP-Adresse. RapidAPI erfährt außerdem, zu welcher Karte du den Preisverlauf ansiehst. Deine Sammlung und deine Fotos erhalten sie nicht.</p><p>Die Daten können auch außerhalb der EU verarbeitet werden, zum Beispiel in den USA. Rechtsgrundlage ist Art. 6 Abs. 1 Buchst. b DSGVO, denn ohne die Abfrage kann die App keine aktuellen Preise zeigen. Mehr dazu steht bei <a href=\"https://rapidapi.com/page/privacy\" hreflang=\"en\">RapidAPI</a> und <a href=\"https://www.exchangerate-api.com/terms\" hreflang=\"en\">ExchangeRate-API</a> (Englisch).</p>"
+    ],
+    "kamera",
+    [
+     "Daten auf deinem Gerät",
+     "<p>TCG Card Scanner speichert auf deinem Gerät:</p><ul><li>deine Sammlungen mit Karten, Anzahl und Datum</li><li>zwischengespeicherte Kartendaten, Preise und Wechselkurse</li><li>Einstellungen wie deine Währung</li></ul>{geraet}{loeschen}"
+    ],
+    "kauf",
+    "kontakt",
+    "rechte"
+   ]
+  },
+  "en": {
+   "stand": "Last updated: 1 January 2027",
+   "kurz": [
+    [
+     "What data?",
+     "Card photos, requests about cards and feedback you send."
+    ],
+    [
+     "What for?",
+     "To identify cards, show prices and improve the app."
+    ],
+    [
+     "Who receives it?",
+     "My server in Germany, OpenAI or Google, Supabase and services for prices. Purchases go through Apple."
+    ]
+   ],
+   "teile": [
+    "verantwortlicher",
+    [
+     "What is sent to the AI",
+     "<p>For a single scan, the app sends your photo for analysis. When you scan with the live camera, no photo is sent to the AI.</p>{ki}"
+    ],
+    [
+     "Live scan and card database",
+     "<p>The card database is hosted by Supabase on a server in Sweden. During a live scan, your device calculates a series of numbers from the camera image and sends only these to the database to find the matching card. The image itself stays on your device.</p><p>The app also loads card data and card images from there. Supabase receives your IP address and learns which cards are requested. The legal basis is Art. 6(1)(b) GDPR. You can read more in <a href=\"https://supabase.com/privacy\">Supabase’s privacy policy</a>.</p>"
+    ],
+    [
+     "Feedback",
+     "<p>If you send me feedback in the app, I store your text and the reasons you selected in the Supabase database. Your name and email address are not included. Please do not write them in the text either.</p><p>Feedback is voluntary. I use it to improve the app. The legal basis is Art. 6(1)(f) GDPR. I delete it after 12 months.</p>"
+    ],
+    [
+     "Prices and exchange rates",
+     "<p>The app loads card sets and price histories through RapidAPI and exchange rates through ExchangeRate-API. Both services receive your IP address. RapidAPI also learns which card’s price history you view. They do not receive your collection or your photos.</p><p>The data may also be processed outside the EU, for example in the USA. The legal basis is Art. 6(1)(b) GDPR, because the app cannot show current prices without these requests. You can read more at <a href=\"https://rapidapi.com/page/privacy\">RapidAPI</a> and <a href=\"https://www.exchangerate-api.com/terms\">ExchangeRate-API</a>.</p>"
+    ],
+    "kamera",
+    [
+     "Data on your device",
+     "<p>TCG Card Scanner stores the following on your device:</p><ul><li>your collections with cards, quantities and dates</li><li>cached card data, prices and exchange rates</li><li>settings such as your currency</li></ul>{geraet}{loeschen}"
+    ],
+    "kauf",
+    "kontakt",
+    "rechte"
+   ]
+  }
+ }
+}

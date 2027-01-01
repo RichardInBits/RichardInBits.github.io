@@ -1,0 +1,112 @@
+{
+ "faq": [
+  [
+   "Worum geht es im Spiel?",
+   "Du durchsuchst das Handy einer verdächtigen Person, sammelst Hinweise und löst den Fall. Alle Personen und Geschichten sind erfunden."
+  ],
+  [
+   "Greift das Spiel auf mein eigenes Handy zu?",
+   "Nein. Chats, Fotos und Orte im Spiel gehören zur Geschichte. Deine eigenen Daten liest die App nicht."
+  ],
+  [
+   "Warum wird meine Antwort nicht akzeptiert?",
+   "Nenne in deiner Antwort mindestens einen Hinweis, den du gefunden hast, zum Beispiel ein Foto oder eine Nachricht. Eine KI prüft freie Antworten und kann sich irren. Versuch es dann mit anderen Worten."
+  ],
+  [
+   "Brauche ich Internet?",
+   "Ja, für freie Antworten, weil eine KI sie prüft."
+  ],
+  [
+   "Wie stelle ich meinen Kauf auf einem neuen Gerät wieder her?",
+   "Melde dich mit demselben Apple Account an, öffne in der App die Premium-Ansicht und tippe auf „Käufe wiederherstellen“."
+  ],
+  [
+   "Wie kündige ich mein Abo?",
+   "Öffne auf dem iPhone die Einstellungen, tippe auf deinen Namen und dann auf „Abonnements“. Dort kannst du kündigen."
+  ]
+ ],
+ "produkt": {
+  "de": "Premium",
+  "en": "Premium"
+ },
+ "privacy": {
+  "de": {
+   "stand": "Stand: 1. Januar 2027",
+   "kurz": [
+    [
+     "Welche Daten?",
+     "Deine selbst geschriebenen Antworten zu einem Fall."
+    ],
+    [
+     "Wofür?",
+     "Damit die KI prüft, ob deine Lösung stimmt."
+    ],
+    [
+     "Wer bekommt sie?",
+     "Mein Server in Deutschland und danach OpenAI oder Google. Käufe laufen über Apple."
+    ]
+   ],
+   "teile": [
+    "verantwortlicher",
+    [
+     "Was an die KI geht",
+     "<p>Bei manchen Fragen schreibst du die Lösung in eigenen Worten. Dann schickt die App deine Antwort, die Frage und die Musterlösung zur Prüfung. Schreib dort bitte nichts Persönliches hinein.</p>{ki}"
+    ],
+    [
+     "Karten von Apple",
+     "<p>Für die Karten im Spiel nutzt die App Apple Karten. Dabei fragt sie bei Apple nach Adressen aus der Geschichte. Deinen eigenen Standort fragt sie nicht ab. Mehr dazu steht in der <a href=\"https://www.apple.com/legal/privacy/\">Datenschutzerklärung von Apple</a>.</p>"
+    ],
+    [
+     "Daten auf deinem Gerät",
+     "<p>Red Flag speichert auf deinem Gerät:</p><ul><li>deinen Spielstand und deine Antworten</li><li>Einstellungen, zum Beispiel für Mitteilungen</li></ul>{geraet}{loeschen}"
+    ],
+    [
+     "Mitteilungen",
+     "<p>Wenn du es erlaubst, erinnert dich die App mit Mitteilungen. Dein Gerät plant sie selbst, ich bekomme davon nichts mit. Du kannst sie jederzeit in den Einstellungen deines Geräts ausschalten.</p>"
+    ],
+    "kauf",
+    "kontakt",
+    "rechte"
+   ]
+  },
+  "en": {
+   "stand": "Last updated: 1 January 2027",
+   "kurz": [
+    [
+     "What data?",
+     "The answers you write yourself for a case."
+    ],
+    [
+     "What for?",
+     "So the AI can check whether your solution is right."
+    ],
+    [
+     "Who receives it?",
+     "My server in Germany and then OpenAI or Google. Purchases go through Apple."
+    ]
+   ],
+   "teile": [
+    "verantwortlicher",
+    [
+     "What is sent to the AI",
+     "<p>For some questions you write the solution in your own words. The app then sends your answer, the question and the model answer to be checked. Please do not write anything personal there.</p>{ki}"
+    ],
+    [
+     "Maps by Apple",
+     "<p>The app uses Apple Maps for the maps in the game. It asks Apple for addresses from the story. It does not request your own location. You can read more in <a href=\"https://www.apple.com/legal/privacy/\">Apple’s privacy policy</a>.</p>"
+    ],
+    [
+     "Data on your device",
+     "<p>Red Flag stores the following on your device:</p><ul><li>your game progress and your answers</li><li>settings, for example for notifications</li></ul>{geraet}{loeschen}"
+    ],
+    [
+     "Notifications",
+     "<p>If you allow it, the app reminds you with notifications. Your device schedules them itself and I do not learn about them. You can turn them off at any time in your device settings.</p>"
+    ],
+    "kauf",
+    "kontakt",
+    "rechte"
+   ]
+  }
+ }
+}

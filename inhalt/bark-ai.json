@@ -1,0 +1,114 @@
+{
+ "faq": [
+  [
+   "Kann die App wirklich Hundesprache übersetzen?",
+   "Nein, nicht wörtlich. Die KI schätzt anhand des Lauts, wie sich dein Hund vermutlich fühlt."
+  ],
+  [
+   "Was mache ich, wenn mein Hund krank wirkt oder zubeißt?",
+   "Geh zum Tierarzt oder zu einer guten Hundeschule. Die App ersetzt beides nicht."
+  ],
+  [
+   "Kann ich die App auch ohne KI nutzen?",
+   "Ja. Trainingsplan, Tagebuch und Klicker funktionieren ohne KI."
+  ],
+  [
+   "Wie ziehe ich meine Erlaubnis für die KI zurück?",
+   "Öffne in der App dein Profil und dort die Einstellungen. Da kannst du die Erlaubnis ausschalten."
+  ],
+  [
+   "Wie stelle ich meinen Kauf auf einem neuen Gerät wieder her?",
+   "Melde dich mit demselben Apple Account an, öffne in der App die Premium-Ansicht und tippe auf „Käufe wiederherstellen“."
+  ],
+  [
+   "Wie kündige ich mein Abo?",
+   "Öffne auf dem iPhone die Einstellungen, tippe auf deinen Namen und dann auf „Abonnements“. Dort kannst du kündigen."
+  ]
+ ],
+ "produkt": {
+  "de": "Premium",
+  "en": "Premium"
+ },
+ "privacy": {
+  "de": {
+   "stand": "Stand: 1. Januar 2027",
+   "kurz": [
+    [
+     "Welche Daten?",
+     "Tonaufnahmen, Hundefotos, deine Fragen und Angaben zu deinem Hund."
+    ],
+    [
+     "Wofür?",
+     "Damit die KI Laute deutet, Rassen erkennt und Trainingstipps gibt."
+    ],
+    [
+     "Wer bekommt sie?",
+     "Mein Server in Deutschland und danach OpenAI oder Google. Käufe laufen über Apple."
+    ]
+   ],
+   "teile": [
+    "verantwortlicher",
+    [
+     "Was an die KI geht",
+     "<p>Die App fragt dich um Erlaubnis, bevor sie etwas an die KI schickt. Ohne Erlaubnis sendet sie nichts. Du kannst sie jederzeit in den Einstellungen der App zurücknehmen.</p><p>Je nach Funktion schickt sie deine Tonaufnahme, dein Hundefoto oder deine Nachrichten. Hast du einen Hund ausgewählt, kommen Angaben aus seinem Profil dazu. Beim Hundetrainer sind das auch Trainingsfortschritt, Notizen und Einträge aus dem Verhaltenstagebuch.</p>{ki}"
+    ],
+    [
+     "Mikrofon",
+     "<p>Die App fragt nach der Erlaubnis für das Mikrofon. Sie nimmt nur auf, wenn du eine Aufnahme startest. Sind dabei Stimmen zu hören, werden sie mitgeschickt. Achte deshalb darauf, dass in der Nähe niemand spricht.</p><p>Auch deine Tonaufnahmen speichert mein Server nicht. Dein eigenes Markerwort fürs Training bleibt auf deinem Gerät.</p>"
+    ],
+    "kamera",
+    [
+     "Daten auf deinem Gerät",
+     "<p>Bark AI speichert auf deinem Gerät:</p><ul><li>Profile deiner Hunde mit Fotos</li><li>Aufnahmen und ihre Auswertungen</li><li>Chats mit dem Hundetrainer</li><li>Trainingsfortschritt, Notizen und Verhaltenstagebuch</li><li>Einstellungen</li></ul>{geraet}{loeschen}"
+    ],
+    [
+     "Mitteilungen",
+     "<p>Wenn du es erlaubst, erinnert dich die App mit Mitteilungen. Dein Gerät plant sie selbst, ich bekomme davon nichts mit. Du kannst sie jederzeit in den Einstellungen deines Geräts ausschalten.</p>"
+    ],
+    "kauf",
+    "kontakt",
+    "rechte"
+   ]
+  },
+  "en": {
+   "stand": "Last updated: 1 January 2027",
+   "kurz": [
+    [
+     "What data?",
+     "Sound recordings, dog photos, your questions and details about your dog."
+    ],
+    [
+     "What for?",
+     "So the AI can interpret sounds, identify breeds and give training tips."
+    ],
+    [
+     "Who receives it?",
+     "My server in Germany and then OpenAI or Google. Purchases go through Apple."
+    ]
+   ],
+   "teile": [
+    "verantwortlicher",
+    [
+     "What is sent to the AI",
+     "<p>The app asks for your permission before it sends anything to the AI. Without permission it sends nothing. You can withdraw it at any time in the app settings.</p><p>Depending on the feature, it sends your sound recording, your dog photo or your messages. If you have selected a dog, details from its profile are added. For the dog trainer this also includes training progress, notes and entries from the behaviour log.</p>{ki}"
+    ],
+    [
+     "Microphone",
+     "<p>The app asks for permission to use the microphone. It only records when you start a recording. If voices can be heard, they are sent as well. Please make sure that nobody is talking nearby.</p><p>My server does not store your sound recordings either. Your own marker word for training stays on your device.</p>"
+    ],
+    "kamera",
+    [
+     "Data on your device",
+     "<p>Bark AI stores the following on your device:</p><ul><li>profiles of your dogs with photos</li><li>recordings and their analyses</li><li>chats with the dog trainer</li><li>training progress, notes and behaviour log</li><li>settings</li></ul>{geraet}{loeschen}"
+    ],
+    [
+     "Notifications",
+     "<p>If you allow it, the app reminds you with notifications. Your device schedules them itself and I do not learn about them. You can turn them off at any time in your device settings.</p>"
+    ],
+    "kauf",
+    "kontakt",
+    "rechte"
+   ]
+  }
+ }
+}

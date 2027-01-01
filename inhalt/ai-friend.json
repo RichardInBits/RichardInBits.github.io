@@ -1,0 +1,104 @@
+{
+ "faq": [
+  [
+   "Schreibe ich mit einem echten Menschen?",
+   "Nein. Alle Freunde in der App sind KI-Figuren."
+  ],
+  [
+   "Ersetzt die App eine Therapie?",
+   "Nein. Sie hört dir zu, ist aber kein Ersatz für ärztliche oder psychologische Hilfe."
+  ],
+  [
+   "Wo finde ich Hilfe in einer Krise?",
+   "Auf <a href=\"https://findahelpline.com\">findahelpline.com</a> findest du kostenlose Hilfe in deinem Land. Bei akuter Gefahr wähle in Europa die 112."
+  ],
+  [
+   "Wie lösche ich einen Chat?",
+   "Öffne den Chat und wähle dort „Löschen“. Dein KI-Freund weiß danach nichts mehr davon."
+  ],
+  [
+   "Wie stelle ich meinen Kauf auf einem neuen Gerät wieder her?",
+   "Melde dich mit demselben Apple Account an, öffne in der App die Premium-Ansicht und tippe auf „Käufe wiederherstellen“."
+  ],
+  [
+   "Wie kündige ich mein Abo?",
+   "Öffne auf dem iPhone die Einstellungen, tippe auf deinen Namen und dann auf „Abonnements“. Dort kannst du kündigen."
+  ]
+ ],
+ "produkt": {
+  "de": "Premium",
+  "en": "Premium"
+ },
+ "privacy": {
+  "de": {
+   "stand": "Stand: 1. Januar 2027",
+   "kurz": [
+    [
+     "Welche Daten?",
+     "Deine Nachrichten im Chat."
+    ],
+    [
+     "Wofür?",
+     "Damit dein KI-Freund dir antworten kann."
+    ],
+    [
+     "Wer bekommt sie?",
+     "Mein Server in Deutschland und danach OpenAI oder Google. Käufe laufen über Apple."
+    ]
+   ],
+   "teile": [
+    "verantwortlicher",
+    [
+     "Was an die KI geht",
+     "<p>Schreibst du eine Nachricht, schickt die App sie zusammen mit den letzten Nachrichten aus diesem Chat. So passt die Antwort zum Gespräch.</p>{ki}"
+    ],
+    [
+     "Persönliche Angaben im Chat",
+     "<p>Im Chat schreibst du vielleicht über deine Gefühle, deine Gesundheit oder andere sehr persönliche Dinge. Solche Angaben können besonders geschützt sein. Ich verarbeite sie nur mit deiner ausdrücklichen Einwilligung (Art. 9 Abs. 2 Buchst. a DSGVO).</p><p>Die Einwilligung ist freiwillig, und du kannst sie jederzeit für die Zukunft widerrufen. Ohne sie kannst du nicht chatten, weil die Antworten von der KI kommen. Schreib bitte keine vollen Namen, Adressen oder andere Angaben, an denen man dich oder andere erkennt.</p>"
+    ],
+    [
+     "Daten auf deinem Gerät",
+     "<p>AI Friend speichert auf deinem Gerät:</p><ul><li>deine Chats</li><li>Farben und andere Einstellungen</li><li>die Zahl deiner kostenlosen Nachrichten</li></ul>{geraet}{loeschen}"
+    ],
+    "kauf",
+    "kontakt",
+    "rechte"
+   ]
+  },
+  "en": {
+   "stand": "Last updated: 1 January 2027",
+   "kurz": [
+    [
+     "What data?",
+     "Your messages in the chat."
+    ],
+    [
+     "What for?",
+     "So your AI friend can reply to you."
+    ],
+    [
+     "Who receives it?",
+     "My server in Germany and then OpenAI or Google. Purchases go through Apple."
+    ]
+   ],
+   "teile": [
+    "verantwortlicher",
+    [
+     "What is sent to the AI",
+     "<p>When you write a message, the app sends it together with the latest messages from this chat. This way the reply fits the conversation.</p>{ki}"
+    ],
+    [
+     "Personal details in the chat",
+     "<p>In the chat you may write about your feelings, your health or other very personal things. Such details can be specially protected. I process them only with your explicit consent (Art. 9(2)(a) GDPR).</p><p>Your consent is voluntary and you can withdraw it at any time for the future. Without it you cannot chat, because the replies come from the AI. Please do not write full names, addresses or other details that could identify you or others.</p>"
+    ],
+    [
+     "Data on your device",
+     "<p>AI Friend stores the following on your device:</p><ul><li>your chats</li><li>colours and other settings</li><li>the number of your free messages</li></ul>{geraet}{loeschen}"
+    ],
+    "kauf",
+    "kontakt",
+    "rechte"
+   ]
+  }
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "faq": [
+  [
+   "Brauche ich Internet?",
+   "Nein. Nur wenn das Sprachpaket für deine Sprache noch fehlt, wird es einmal von Apple geladen."
+  ],
+  [
+   "Warum wurde nur meine Aufnahme gespeichert und kein Text geschrieben?",
+   "Die fertigen Texte schreibt Apple Intelligence. Ist es auf deinem Gerät nicht verfügbar oder ausgeschaltet, speichert die App deine Aufnahme als Spracheintrag."
+  ],
+  [
+   "Kann jemand anderes mein Tagebuch lesen?",
+   "Die App schickt deine Einträge an niemanden. Wer dein entsperrtes Gerät in der Hand hat, kann sie aber öffnen."
+  ],
+  [
+   "Was passiert mit meinen Einträgen, wenn ich die App lösche?",
+   "Sie werden mit gelöscht. Nur in einem Backup deines Geräts können sie noch enthalten sein."
+  ]
+ ],
+ "privacy": {
+  "de": {
+   "stand": "Stand: 1. Januar 2027",
+   "kurz": [
+    [
+     "Welche Daten?",
+     "Deine Aufnahmen und Tagebucheinträge. Alles bleibt auf deinem Gerät."
+    ],
+    [
+     "Wofür?",
+     "Damit aus deiner Aufnahme ein Tagebucheintrag wird."
+    ],
+    [
+     "Wer bekommt sie?",
+     "Niemand. Auch die KI läuft direkt auf deinem Gerät."
+    ]
+   ],
+   "teile": [
+    "verantwortlicher",
+    [
+     "Daten in der App",
+     "<p>Voice Journal speichert auf deinem Gerät:</p><ul><li>deine Tagebucheinträge mit Titel, Text und Datum</li><li>Aufnahmen, die du als Spracheintrag behältst</li><li>Einstellungen wie das Aussehen</li></ul>{lokal}{loeschen}"
+    ],
+    [
+     "Mikrofon und Aufnahmen",
+     "<p>Die App fragt nach der Erlaubnis für das Mikrofon. Sie nimmt nur auf, wenn du eine Aufnahme startest. Die Erlaubnis kannst du jederzeit in den Einstellungen deines Geräts zurücknehmen.</p><p>Hat die App aus deiner Aufnahme einen Text geschrieben, löscht sie die Aufnahme. Geht das nicht, bleibt die Aufnahme als Spracheintrag auf deinem Gerät. Löschst du den Eintrag, wird auch sie gelöscht.</p>"
+    ],
+    [
+     "Spracherkennung und Apple Intelligence",
+     "<p>Spracherkennung und Apple Intelligence verarbeiten deine Aufnahme und deinen Text direkt auf deinem Gerät. Beides geht nicht an einen Server.</p><p>Fehlt auf deinem Gerät das Sprachpaket für deine Sprache, lädt es die App von Apple herunter. Deine Aufnahmen werden dabei nicht übertragen.</p>"
+    ],
+    "appstore",
+    "kontakt",
+    "rechte"
+   ]
+  },
+  "en": {
+   "stand": "Last updated: 1 January 2027",
+   "kurz": [
+    [
+     "What data?",
+     "Your recordings and journal entries. Everything stays on your device."
+    ],
+    [
+     "What for?",
+     "To turn your recording into a journal entry."
+    ],
+    [
+     "Who receives it?",
+     "Nobody. The AI also runs directly on your device."
+    ]
+   ],
+   "teile": [
+    "verantwortlicher",
+    [
+     "Data in the app",
+     "<p>Voice Journal stores the following on your device:</p><ul><li>your journal entries with title, text and date</li><li>recordings you keep as voice entries</li><li>settings such as the appearance</li></ul>{lokal}{loeschen}"
+    ],
+    [
+     "Microphone and recordings",
+     "<p>The app asks for permission to use the microphone. It only records when you start a recording. You can withdraw the permission at any time in your device settings.</p><p>Once the app has written a text from your recording, it deletes the recording. If that is not possible, the recording stays on your device as a voice entry. If you delete the entry, the recording is deleted too.</p>"
+    ],
+    [
+     "Speech recognition and Apple Intelligence",
+     "<p>Speech recognition and Apple Intelligence process your recording and your text directly on your device. Neither is sent to a server.</p><p>If the language pack for your language is missing on your device, the app downloads it from Apple. Your recordings are not transferred in the process.</p>"
+    ],
+    "appstore",
+    "kontakt",
+    "rechte"
+   ]
+  }
+ }
+}

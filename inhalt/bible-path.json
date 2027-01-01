@@ -1,0 +1,122 @@
+{
+ "faq": [
+  [
+   "Wie füge ich das Widget hinzu?",
+   "Halte auf dem Home-Bildschirm eine freie Stelle gedrückt, tippe auf „Bearbeiten“, dann auf „Widget hinzufügen“ und such nach Bible Path."
+  ],
+  [
+   "Kann ich verschiedene Übersetzungen lesen?",
+   "Ja. Du kannst in der App mehrere Übersetzungen laden und zwischen ihnen wechseln."
+  ],
+  [
+   "Kann ich mich auf die Antworten der KI verlassen?",
+   "Nicht immer. Eine KI kann sich irren. Lies wichtige Stellen selbst in der Bibel nach. Die App ersetzt keine Seelsorge und keine medizinische Hilfe."
+  ],
+  [
+   "Wo finde ich Hilfe in einer Krise?",
+   "Auf <a href=\"https://findahelpline.com\">findahelpline.com</a> findest du kostenlose Hilfe in deinem Land. Bei akuter Gefahr wähle in Europa die 112."
+  ],
+  [
+   "Wie stelle ich meinen Kauf auf einem neuen Gerät wieder her?",
+   "Melde dich mit demselben Apple Account an, öffne in der App die Premium-Ansicht und tippe auf „Käufe wiederherstellen“."
+  ],
+  [
+   "Wie kündige ich mein Abo?",
+   "Öffne auf dem iPhone die Einstellungen, tippe auf deinen Namen und dann auf „Abonnements“. Dort kannst du kündigen."
+  ]
+ ],
+ "produkt": {
+  "de": "Premium",
+  "en": "Premium"
+ },
+ "privacy": {
+  "de": {
+   "stand": "Stand: 1. Januar 2027",
+   "kurz": [
+    [
+     "Welche Daten?",
+     "Deine Fragen, Texte und Fotos, wenn du die KI nutzt."
+    ],
+    [
+     "Wofür?",
+     "Damit die KI Fragen zur Bibel beantwortet und passende Verse findet."
+    ],
+    [
+     "Wer bekommt sie?",
+     "Mein Server in Deutschland und danach OpenAI oder Google. Käufe laufen über Apple."
+    ]
+   ],
+   "teile": [
+    "verantwortlicher",
+    [
+     "Was an die KI geht",
+     "<p>Im Chat schickt die App deine Nachrichten und den Vers, um den es geht. Bei der Verssuche schickt sie deinen Text oder dein Foto.</p><p>Für die Auslegung des Tagesverses schickt sie nur den Vers, die Übersetzung und deine Sprache.</p>{ki}"
+    ],
+    [
+     "Angaben zu deinem Glauben",
+     "<p>Deine Fragen können etwas über deinen Glauben oder deine Gesundheit verraten. Solche Angaben sind besonders geschützt. Ich verarbeite sie nur mit deiner ausdrücklichen Einwilligung (Art. 9 Abs. 2 Buchst. a DSGVO).</p><p>Die Einwilligung ist freiwillig, und du kannst sie jederzeit für die Zukunft widerrufen. Bibel, Notizen und Check-in kannst du auch ohne KI nutzen. Schreib bitte keine Namen oder andere Angaben, an denen man dich erkennt.</p>"
+    ],
+    [
+     "Bibeln herunterladen",
+     "<p>Lädst du eine weitere Übersetzung, kommt die Datei von GitHub, Inc. aus den USA. GitHub erhält dabei deine IP-Adresse und erfährt, welche Datei geladen wird. Rechtsgrundlage ist Art. 6 Abs. 1 Buchst. b DSGVO. Mehr dazu steht in der <a href=\"https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement\">Datenschutzerklärung von GitHub</a>.</p>"
+    ],
+    "kamera",
+    [
+     "Daten auf deinem Gerät",
+     "<p>Bible Path speichert auf deinem Gerät:</p><ul><li>Lesefortschritt, Markierungen und Notizen</li><li>deinen täglichen Check-in, zum Beispiel deine Stimmung</li><li>geladene Bibeln und die Auslegung des Tagesverses</li><li>Einstellungen</li></ul>{geraet}{loeschen}"
+    ],
+    [
+     "Mitteilungen",
+     "<p>Wenn du es erlaubst, erinnert dich die App mit Mitteilungen. Dein Gerät plant sie selbst, ich bekomme davon nichts mit. Du kannst sie jederzeit in den Einstellungen deines Geräts ausschalten.</p>"
+    ],
+    "kauf",
+    "kontakt",
+    "rechte"
+   ]
+  },
+  "en": {
+   "stand": "Last updated: 1 January 2027",
+   "kurz": [
+    [
+     "What data?",
+     "Your questions, texts and photos when you use the AI."
+    ],
+    [
+     "What for?",
+     "So the AI can answer questions about the Bible and find matching verses."
+    ],
+    [
+     "Who receives it?",
+     "My server in Germany and then OpenAI or Google. Purchases go through Apple."
+    ]
+   ],
+   "teile": [
+    "verantwortlicher",
+    [
+     "What is sent to the AI",
+     "<p>In the chat, the app sends your messages and the verse they are about. In the verse finder, it sends your text or your photo.</p><p>For the explanation of the daily verse, it only sends the verse, the translation and your language.</p>{ki}"
+    ],
+    [
+     "Details about your faith",
+     "<p>Your questions can reveal something about your faith or your health. Such details are specially protected. I process them only with your explicit consent (Art. 9(2)(a) GDPR).</p><p>Your consent is voluntary and you can withdraw it at any time for the future. You can also use the Bible, notes and check-in without AI. Please do not write names or other details that could identify you.</p>"
+    ],
+    [
+     "Downloading Bibles",
+     "<p>When you download another translation, the file comes from GitHub, Inc. in the USA. GitHub receives your IP address and learns which file is downloaded. The legal basis is Art. 6(1)(b) GDPR. You can read more in <a href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">GitHub’s privacy statement</a>.</p>"
+    ],
+    "kamera",
+    [
+     "Data on your device",
+     "<p>Bible Path stores the following on your device:</p><ul><li>reading progress, highlights and notes</li><li>your daily check-in, for example your mood</li><li>downloaded Bibles and the explanation of the daily verse</li><li>settings</li></ul>{geraet}{loeschen}"
+    ],
+    [
+     "Notifications",
+     "<p>If you allow it, the app reminds you with notifications. Your device schedules them itself and I do not learn about them. You can turn them off at any time in your device settings.</p>"
+    ],
+    "kauf",
+    "kontakt",
+    "rechte"
+   ]
+  }
+ }
+}
