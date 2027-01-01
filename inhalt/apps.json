@@ -1,0 +1,191 @@
+[
+ {
+  "id": 6476934442,
+  "slug": "pure-pomodoro",
+  "name": "Pure Pomodoro",
+  "desc": "Fokus-Timer für Schule, Uni und Arbeit.",
+  "color": "#2f2554",
+  "group": "Timer und Gewohnheiten",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a2/82/8e/a2828ea4-43ed-2d80-94d1-3127953473c3/NewAppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg"
+ },
+ {
+  "id": 6781230951,
+  "slug": "social-media-timer",
+  "name": "Social Media Timer",
+  "desc": "Zeigt dir, wie lange du wirklich scrollst.",
+  "color": "#f0a53c",
+  "group": "Timer und Gewohnheiten",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/65/01/1b/65011bbf-d5b6-4c2c-bb8b-f3e49e732202/AppIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/512x512bb.jpg"
+ },
+ {
+  "id": 6775564847,
+  "slug": "get-100",
+  "name": "Get 100%",
+  "desc": "Deine Gewohnheiten in einer einzigen Zahl.",
+  "color": "#a9d8df",
+  "group": "Timer und Gewohnheiten",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8e/1f/5f/8e1f5f50-06ad-afe3-d87f-fd90497d3130/NewIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
+ },
+ {
+  "id": 6738324714,
+  "slug": "wood-identifier",
+  "name": "Wood Identifier",
+  "desc": "Erkennt Holzarten per Foto.",
+  "color": "#8b9a9d",
+  "group": "KI-Scanner",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/e7/7c/17e77cef-8507-a2c3-7f62-a687f35c0598/NewWood-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+ },
+ {
+  "id": 6738750477,
+  "slug": "horse-identifier",
+  "name": "Horse Identifier",
+  "desc": "Erkennt Pferderassen per Foto.",
+  "color": "#85738a",
+  "group": "KI-Scanner",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8f/d9/07/8fd907bf-4222-236d-777b-88bb18b778e7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+ },
+ {
+  "id": 6738842038,
+  "slug": "flower-identifier",
+  "name": "Flower Identifier",
+  "desc": "Erkennt Blumen und Pflanzen per Foto.",
+  "color": "#33364a",
+  "group": "KI-Scanner",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a2/40/2d/a2402dce-8052-a597-dfb3-b12f4c573eb1/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+ },
+ {
+  "id": 6789573615,
+  "slug": "sea-shell-identifier",
+  "name": "Sea Shell Identifier",
+  "desc": "Bestimmt Muscheln vom Strand.",
+  "color": "#d3b3a6",
+  "group": "KI-Scanner",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8c/89/e1/8c89e169-20c2-f0e3-44f1-10c9ad666efa/AppIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/512x512bb.jpg"
+ },
+ {
+  "id": 6747720817,
+  "slug": "marine-biology",
+  "name": "Marine Biology",
+  "desc": "Erkennt Fische und andere Meerestiere.",
+  "color": "#0f4468",
+  "group": "KI-Scanner",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/a3/b4/eca3b41b-c22c-b975-f94d-8d6c781a44b1/FishIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/512x512bb.jpg"
+ },
+ {
+  "id": 6747683228,
+  "slug": "ultimate-ai-identifier",
+  "name": "Ultimate AI Identifier",
+  "desc": "Kamera drauf halten und erfahren, was es ist.",
+  "color": "#eeb375",
+  "group": "KI-Scanner",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d8/1a/ac/d81aacca-83c2-1eca-27bb-3cd5660a77cf/AppIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/512x512bb.jpg"
+ },
+ {
+  "id": 6757088691,
+  "slug": "tcg-card-scanner",
+  "name": "TCG Card Scanner",
+  "desc": "Begleiter für deine Sammelkarten.",
+  "color": "#e5483d",
+  "group": "KI-Scanner",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4c/0e/f2/4c0ef265-c7c7-a8bf-8f8a-d5c574e14383/PokeScanIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/512x512bb.jpg"
+ },
+ {
+  "id": 6737858002,
+  "slug": "outfit-checker",
+  "name": "Outfit Checker",
+  "desc": "Outfit-Analyse und digitaler Kleiderschrank.",
+  "color": "#9a9cec",
+  "group": "KI-Scanner",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/18/29/13/182913cc-e5cc-e5c6-b09b-8a9b17d98edb/OutfitIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg"
+ },
+ {
+  "id": 6739181487,
+  "slug": "recipe-maker",
+  "name": "Recipe Maker",
+  "desc": "Macht aus Essensfotos Rezepte.",
+  "color": "#dcdcdc",
+  "group": "KI-Scanner",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a4/28/97/a4289715-fd8e-33ee-a29f-0eaf9d40138d/AppIcon-0-0-1x_U007epad-0-1-P3-85-220.png/512x512bb.jpg"
+ },
+ {
+  "id": 6742746352,
+  "slug": "bible-path",
+  "name": "Bible Path",
+  "desc": "Jeden Tag ein Vers und Hilfe beim Bibelstudium.",
+  "color": "#f5c977",
+  "group": "Weitere KI-Apps",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a3/fe/fa/a3fefa1a-f131-aa03-2511-ea40d8c42c1f/LiqIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+ },
+ {
+  "id": 6740242656,
+  "slug": "ai-friend",
+  "name": "AI Friend",
+  "desc": "Virtuelle Freundin, die zuhört.",
+  "color": "#7377f2",
+  "group": "Weitere KI-Apps",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ce/eb/9a/ceeb9a54-4b15-50e4-d266-34c2ffcefc89/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg"
+ },
+ {
+  "id": 6789918874,
+  "slug": "bark-ai",
+  "name": "Bark AI",
+  "desc": "Hundelaute, Rassen und Trainingstipps.",
+  "color": "#1f83f5",
+  "group": "Weitere KI-Apps",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/00/64/78/0064789c-95f5-2366-05d1-5ef3249bb2fd/AppIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/512x512bb.jpg"
+ },
+ {
+  "id": 6816920541,
+  "slug": "red-flag",
+  "name": "Red Flag",
+  "desc": "Detektivspiel: Jemand lügt. Kannst du es beweisen?",
+  "color": "#ff5f78",
+  "group": "Spiele und Punktezähler",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/40/9a/d2/409ad2d3-3b2d-c01d-da39-6fff9544eafb/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg"
+ },
+ {
+  "id": 6760020890,
+  "slug": "finde-den-imposter",
+  "name": "Finde den Imposter",
+  "desc": "Partyspiel für Freunde und Familie.",
+  "color": "#f09a7c",
+  "group": "Spiele und Punktezähler",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/6d/ca/c96dcade-6868-d0a9-5ad4-fbdd759f4df2/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/512x512bb.jpg"
+ },
+ {
+  "id": 6737694149,
+  "slug": "tally-board",
+  "name": "Tally Board",
+  "desc": "Punkte zählen für Brettspieler.",
+  "color": "#ab4343",
+  "group": "Spiele und Punktezähler",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/22/e0/0c/22e00c92-4cd4-7c85-d47f-2c9249ffbe5c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+ },
+ {
+  "id": 6793620781,
+  "slug": "skat-doppelkopf-romme",
+  "name": "Skat, Doppelkopf, Rommé",
+  "desc": "Der Punkteblock für den Spieleabend.",
+  "color": "#4a4ce0",
+  "group": "Spiele und Punktezähler",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/25/07/b1/2507b1cb-d55c-198e-8276-e6002b0488dc/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg"
+ },
+ {
+  "id": 6756187096,
+  "slug": "voice-journal",
+  "name": "Voice Journal",
+  "desc": "Tagebuch zum Einsprechen, offline.",
+  "color": "#8a1f6e",
+  "group": "Alltag und Mac",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f0/c4/cb/f0c4cb9c-7d35-5d06-119a-9804773fc20c/VoiceJournal-Icon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/512x512bb.jpg"
+ },
+ {
+  "id": 6743500424,
+  "slug": "capuchin",
+  "name": "Capuchin",
+  "desc": "Macht am Mac Posts aus Screenshots.",
+  "color": "#f88090",
+  "group": "Alltag und Mac",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ef/d5/26/efd5264f-4a14-7d85-12ed-b7c50fb08df1/NewIcon-0-0-85-220-0-6-0-2x-sRGB.png/512x512bb.png"
+ }
+]

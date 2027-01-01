@@ -1,0 +1,27 @@
+{
+ "faq": [
+  ["Läuft der Timer weiter, wenn ich die App verlasse?", "Das entscheidest du in den Einstellungen. Die Zeit kann weiterlaufen oder anhalten."],
+  ["Kann ich die Länge einer Runde ändern?", "Ja, kostenlos. Klassisch sind 25 oder 50 Minuten, du kannst aber auch eine eigene Zeit einstellen."],
+  ["Wo sehe ich meine bisherigen Runden?", "Tippe auf das Kalendersymbol. Je dunkler ein Tag ist, desto mehr hast du geschafft. Die Details zu einem Tag gehören zu Premium."],
+  ["Wie stelle ich Premium auf einem neuen Gerät wieder her?", "Melde dich mit demselben Apple Account an, öffne in der App die Premium-Ansicht und tippe auf „Käufe wiederherstellen“."],
+  ["Wie kündige ich mein Abo?", "Öffne auf dem iPhone die Einstellungen, tippe auf deinen Namen und dann auf „Abonnements“. Dort kannst du kündigen."]
+ ],
+ "privacy": {
+  "de": {
+   "stand": "Stand: 1. Januar 2027",
+   "kurz": [["Welche Daten?", "Deine Runden und Einstellungen. Sie bleiben auf deinem Gerät."], ["Wofür?", "Für den Timer, den Kalender und deine Statistik."], ["Wer bekommt sie?", "Niemand. Nur Käufe laufen über Apple."]],
+   "teile": ["verantwortlicher",
+    ["Daten in der App", "<p>Pure Pomodoro speichert auf deinem Gerät:</p><ul><li>deine abgeschlossenen Runden mit Datum, Uhrzeit, Art und Länge</li><li>den Stand des laufenden Timers</li><li>deine Einstellungen, zum Beispiel Hintergrund und Alarm</li></ul><p>Die App schickt diese Daten weder an mich noch an andere. Du brauchst kein Konto. Es gibt keine Werbung, kein Tracking und keine Analysedienste.</p><p>Die Daten sind nötig, damit die App funktioniert. Rechtsgrundlagen sind § 25 Abs. 2 Nr. 2 TDDDG und, soweit die DSGVO gilt, Art. 6 Abs. 1 Buchst. b DSGVO.</p><p>Löschst du die App, werden auch diese Daten vom Gerät entfernt. Nutzt du ein Backup von Apple, zum Beispiel iCloud-Backup, können sie dort enthalten sein. Das steuerst du in den Einstellungen deines Geräts.</p>"],
+    ["Mitteilungen", "<p>Wenn du es erlaubst, meldet sich die App am Ende einer Runde oder Pause. Die Mitteilung und die Timer-Anzeige auf dem Sperrbildschirm entstehen direkt auf deinem Gerät. Mitteilungen kannst du jederzeit in den Einstellungen deines Geräts ausschalten.</p>"],
+    "kauf", "kontakt", "rechte"]
+  },
+  "en": {
+   "stand": "Last updated: 1 January 2027",
+   "kurz": [["What data?", "Your sessions and settings. They stay on your device."], ["What for?", "For the timer, the calendar and your statistics."], ["Who receives it?", "Nobody. Only purchases go through Apple."]],
+   "teile": ["verantwortlicher",
+    ["Data in the app", "<p>Pure Pomodoro stores the following on your device:</p><ul><li>your completed sessions with date, time, type and length</li><li>the state of the running timer</li><li>your settings, for example background and alarm</li></ul><p>The app does not send this data to me or to anyone else. You do not need an account. There are no ads, no tracking and no analytics services.</p><p>The app needs this data to work. The legal bases are Section 25(2) no. 2 of the German TDDDG and, where the GDPR applies, Art. 6(1)(b) GDPR.</p><p>If you delete the app, this data is removed from the device as well. If you use an Apple backup such as iCloud Backup, the data may be included there. You control this in your device settings.</p>"],
+    ["Notifications", "<p>If you allow it, the app notifies you when a session or break ends. The notification and the timer on the Lock Screen are created directly on your device. You can turn off notifications at any time in your device settings.</p>"],
+    "kauf", "kontakt", "rechte"]
+  }
+ }
+}
