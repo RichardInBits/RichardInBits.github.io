@@ -1,0 +1,98 @@
+{
+ "faq": [
+  [
+   "Was erkennt die App?",
+   "Sie erkennt Pferderassen per Foto und sammelt die Rassen, die du entdeckt hast."
+  ],
+  [
+   "Kann ich Fragen zu einer Rasse stellen?",
+   "Ja, im Chat. Einige Fragen sind kostenlos."
+  ],
+  [
+   "Warum liegt das Ergebnis manchmal daneben?",
+   "Eine KI kann sich irren. Ein helles, scharfes Foto aus der Nähe hilft. Am besten ist das ganze Pferd von der Seite zu sehen."
+  ],
+  [
+   "Brauche ich Internet?",
+   "Ja, für die Auswertung durch die KI. Was du gespeichert hast, kannst du auch ohne Internet ansehen."
+  ],
+  [
+   "Wie stelle ich meinen Kauf auf einem neuen Gerät wieder her?",
+   "Melde dich mit demselben Apple Account an, öffne in der App die Premium-Ansicht und tippe auf „Käufe wiederherstellen“."
+  ],
+  [
+   "Wie kündige ich mein Abo?",
+   "Öffne auf dem iPhone die Einstellungen, tippe auf deinen Namen und dann auf „Abonnements“. Dort kannst du kündigen."
+  ]
+ ],
+ "produkt": {
+  "de": "Premium",
+  "en": "Premium"
+ },
+ "privacy": {
+  "de": {
+   "stand": "Stand: 1. Januar 2027",
+   "kurz": [
+    [
+     "Welche Daten?",
+     "Dein Foto und deine Fragen im Chat."
+    ],
+    [
+     "Wofür?",
+     "Damit die KI die Rasse erkennt und Fragen beantwortet."
+    ],
+    [
+     "Wer bekommt sie?",
+     "Mein Server in Deutschland und danach OpenAI oder Google. Käufe laufen über Apple."
+    ]
+   ],
+   "teile": [
+    "verantwortlicher",
+    [
+     "Was an die KI geht",
+     "<p>Willst du etwas erkennen lassen, schickt die App das Foto zur Auswertung. Stellst du Fragen im Chat, schickt sie auch deine Nachrichten und die Rasse, um die es geht.</p>{ki}"
+    ],
+    "kamera",
+    [
+     "Daten auf deinem Gerät",
+     "<p>Horse Identifier speichert auf deinem Gerät:</p><ul><li>entdeckte Rassen mit Datum und Foto</li><li>Einstellungen und die Zahl deiner kostenlosen Scans und Fragen</li></ul>{geraet}{loeschen}"
+    ],
+    "kauf",
+    "kontakt",
+    "rechte"
+   ]
+  },
+  "en": {
+   "stand": "Last updated: 1 January 2027",
+   "kurz": [
+    [
+     "What data?",
+     "Your photo and your questions in the chat."
+    ],
+    [
+     "What for?",
+     "So the AI can identify the breed and answer questions."
+    ],
+    [
+     "Who receives it?",
+     "My server in Germany and then OpenAI or Google. Purchases go through Apple."
+    ]
+   ],
+   "teile": [
+    "verantwortlicher",
+    [
+     "What is sent to the AI",
+     "<p>When you want something identified, the app sends the photo for analysis. When you ask questions in the chat, it also sends your messages and the breed they are about.</p>{ki}"
+    ],
+    "kamera",
+    [
+     "Data on your device",
+     "<p>Horse Identifier stores the following on your device:</p><ul><li>discovered breeds with date and photo</li><li>settings and the number of your free scans and questions</li></ul>{geraet}{loeschen}"
+    ],
+    "kauf",
+    "kontakt",
+    "rechte"
+   ]
+  }
+ }
+}

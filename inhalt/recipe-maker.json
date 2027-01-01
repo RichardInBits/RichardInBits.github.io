@@ -1,0 +1,106 @@
+{
+ "faq": [
+  [
+   "Wie entsteht ein Rezept?",
+   "Mach ein Foto von einem Gericht oder beschreibe es. Die KI schreibt daraus ein Rezept."
+  ],
+  [
+   "Kann ich mich bei Allergien auf die App verlassen?",
+   "Nein. Die KI lässt Zutaten weg, die du angibst, kann sich aber irren. Prüfe bei Allergien immer selbst jede Zutat."
+  ],
+  [
+   "Wie genau sind die Kalorien?",
+   "Sie sind nur geschätzt und ersetzen keine Ernährungsberatung."
+  ],
+  [
+   "Brauche ich Internet?",
+   "Ja, für die Auswertung durch die KI. Was du gespeichert hast, kannst du auch ohne Internet ansehen."
+  ],
+  [
+   "Wie stelle ich meinen Kauf auf einem neuen Gerät wieder her?",
+   "Melde dich mit demselben Apple Account an, öffne in der App die Premium-Ansicht und tippe auf „Käufe wiederherstellen“."
+  ],
+  [
+   "Wie kündige ich mein Abo?",
+   "Öffne auf dem iPhone die Einstellungen, tippe auf deinen Namen und dann auf „Abonnements“. Dort kannst du kündigen."
+  ]
+ ],
+ "produkt": {
+  "de": "Premium",
+  "en": "Premium"
+ },
+ "privacy": {
+  "de": {
+   "stand": "Stand: 1. Januar 2027",
+   "kurz": [
+    [
+     "Welche Daten?",
+     "Essensfotos, Beschreibungen und deine Ernährungsangaben."
+    ],
+    [
+     "Wofür?",
+     "Damit die KI passende Rezepte schreibt und Kalorien schätzt."
+    ],
+    [
+     "Wer bekommt sie?",
+     "Mein Server in Deutschland und danach OpenAI oder Google. Käufe laufen über Apple."
+    ]
+   ],
+   "teile": [
+    "verantwortlicher",
+    [
+     "Was an die KI geht",
+     "<p>Für ein Rezept schickt die App dein Foto oder deine Beschreibung. Dazu kommen deine Ernährungsweise, Unverträglichkeiten, Sprache und Maßeinheiten. Für Kalorien und Einkaufsvorschläge schickt sie das Foto oder das Rezept.</p>{ki}"
+    ],
+    [
+     "Unverträglichkeiten",
+     "<p>Trägst du Unverträglichkeiten ein, schickt die App sie bei jedem neuen Rezept mit, damit die KI diese Zutaten weglässt. Solche Angaben können etwas über deine Gesundheit verraten. Ich verarbeite sie deshalb nur mit deiner ausdrücklichen Einwilligung (Art. 9 Abs. 2 Buchst. a DSGVO).</p><p>Die Angabe ist freiwillig. Du kannst sie jederzeit in der App löschen. Dann wird sie bei neuen Rezepten nicht mehr mitgeschickt.</p>"
+    ],
+    "kamera",
+    [
+     "Daten auf deinem Gerät",
+     "<p>Recipe Maker speichert auf deinem Gerät:</p><ul><li>deine Rezepte mit Fotos</li><li>Einkaufslisten und Kalorieneinträge</li><li>Ernährungsweise, Unverträglichkeiten, Sprache und Maßeinheiten</li></ul>{geraet}{loeschen}"
+    ],
+    "kauf",
+    "kontakt",
+    "rechte"
+   ]
+  },
+  "en": {
+   "stand": "Last updated: 1 January 2027",
+   "kurz": [
+    [
+     "What data?",
+     "Food photos, descriptions and your dietary details."
+    ],
+    [
+     "What for?",
+     "So the AI can write suitable recipes and estimate calories."
+    ],
+    [
+     "Who receives it?",
+     "My server in Germany and then OpenAI or Google. Purchases go through Apple."
+    ]
+   ],
+   "teile": [
+    "verantwortlicher",
+    [
+     "What is sent to the AI",
+     "<p>For a recipe, the app sends your photo or your description. It also sends your diet, intolerances, language and units. For calories and shopping suggestions it sends the photo or the recipe.</p>{ki}"
+    ],
+    [
+     "Intolerances",
+     "<p>If you enter intolerances, the app sends them along with every new recipe so that the AI leaves out these ingredients. Such details can reveal something about your health. I therefore process them only with your explicit consent (Art. 9(2)(a) GDPR).</p><p>Entering them is voluntary. You can delete them in the app at any time. They are then no longer sent with new recipes.</p>"
+    ],
+    "kamera",
+    [
+     "Data on your device",
+     "<p>Recipe Maker stores the following on your device:</p><ul><li>your recipes with photos</li><li>shopping lists and calorie entries</li><li>diet, intolerances, language and units</li></ul>{geraet}{loeschen}"
+    ],
+    "kauf",
+    "kontakt",
+    "rechte"
+   ]
+  }
+ }
+}

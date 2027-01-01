@@ -1,0 +1,94 @@
+{
+ "faq": [
+  [
+   "Was kann die App?",
+   "Sie erkennt Blumen und Pflanzen per Foto und gibt Tipps zur Pflege."
+  ],
+  [
+   "Kann ich mich auf das Ergebnis verlassen?",
+   "Eine KI kann sich irren. Ein helles, scharfes Foto aus der Nähe hilft. Iss eine Pflanze nie nur deshalb, weil die App sie für ungiftig hält."
+  ],
+  [
+   "Brauche ich Internet?",
+   "Ja, für die Auswertung durch die KI. Was du gespeichert hast, kannst du auch ohne Internet ansehen."
+  ],
+  [
+   "Wie stelle ich meinen Kauf auf einem neuen Gerät wieder her?",
+   "Melde dich mit demselben Apple Account an, öffne in der App die Premium-Ansicht und tippe auf „Käufe wiederherstellen“."
+  ],
+  [
+   "Wie kündige ich mein Abo?",
+   "Öffne auf dem iPhone die Einstellungen, tippe auf deinen Namen und dann auf „Abonnements“. Dort kannst du kündigen."
+  ]
+ ],
+ "produkt": {
+  "de": "Premium",
+  "en": "Premium"
+ },
+ "privacy": {
+  "de": {
+   "stand": "Stand: 1. Januar 2027",
+   "kurz": [
+    [
+     "Welche Daten?",
+     "Dein Foto und deine Fragen dazu."
+    ],
+    [
+     "Wofür?",
+     "Damit die KI die Pflanze erkennt und Tipps gibt."
+    ],
+    [
+     "Wer bekommt sie?",
+     "Mein Server in Deutschland und danach OpenAI oder Google. Käufe laufen über Apple."
+    ]
+   ],
+   "teile": [
+    "verantwortlicher",
+    [
+     "Was an die KI geht",
+     "<p>Lässt du eine Pflanze erkennen, schickt die App das Foto und deine Fragen dazu zur Auswertung.</p>{ki}"
+    ],
+    "kamera",
+    [
+     "Daten auf deinem Gerät",
+     "<p>Flower Identifier speichert auf deinem Gerät:</p><ul><li>deinen Verlauf mit Fotos, Fragen und Antworten</li><li>Einstellungen und die Zahl deiner kostenlosen Scans</li></ul>{geraet}{loeschen}"
+    ],
+    "kauf",
+    "kontakt",
+    "rechte"
+   ]
+  },
+  "en": {
+   "stand": "Last updated: 1 January 2027",
+   "kurz": [
+    [
+     "What data?",
+     "Your photo and your questions about it."
+    ],
+    [
+     "What for?",
+     "So the AI can identify the plant and give tips."
+    ],
+    [
+     "Who receives it?",
+     "My server in Germany and then OpenAI or Google. Purchases go through Apple."
+    ]
+   ],
+   "teile": [
+    "verantwortlicher",
+    [
+     "What is sent to the AI",
+     "<p>When you want a plant identified, the app sends the photo and your questions about it for analysis.</p>{ki}"
+    ],
+    "kamera",
+    [
+     "Data on your device",
+     "<p>Flower Identifier stores the following on your device:</p><ul><li>your history with photos, questions and answers</li><li>settings and the number of your free scans</li></ul>{geraet}{loeschen}"
+    ],
+    "kauf",
+    "kontakt",
+    "rechte"
+   ]
+  }
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "faq": [
+  [
+   "Was kann die App?",
+   "Sie bewertet dein Outfit per Foto, verwaltet deinen Kleiderschrank und hilft dir beim Zusammenstellen und Packen."
+  ],
+  [
+   "Muss mein Gesicht auf dem Foto zu sehen sein?",
+   "Nein, für die Bewertung eines Outfits nicht. Nur für die Analyse deines Farbtyps ist es wichtig."
+  ],
+  [
+   "Kann ich gespeicherte Chats löschen?",
+   "Ja. Damit löschst du auch die Fotos, die zu dem Chat gehören."
+  ],
+  [
+   "Brauche ich Internet?",
+   "Ja, für die Auswertung durch die KI. Was du gespeichert hast, kannst du auch ohne Internet ansehen."
+  ],
+  [
+   "Wie stelle ich meinen Kauf auf einem neuen Gerät wieder her?",
+   "Melde dich mit demselben Apple Account an, öffne in der App die Premium-Ansicht und tippe auf „Käufe wiederherstellen“."
+  ],
+  [
+   "Wie kündige ich mein Abo?",
+   "Öffne auf dem iPhone die Einstellungen, tippe auf deinen Namen und dann auf „Abonnements“. Dort kannst du kündigen."
+  ]
+ ],
+ "produkt": {
+  "de": "Premium",
+  "en": "Premium"
+ },
+ "privacy": {
+  "de": {
+   "stand": "Stand: 1. Januar 2027",
+   "kurz": [
+    [
+     "Welche Daten?",
+     "Fotos von dir und deiner Kleidung sowie deine Fragen."
+    ],
+    [
+     "Wofür?",
+     "Für Stiltipps, Farbtyp und Kleiderschrank."
+    ],
+    [
+     "Wer bekommt sie?",
+     "Mein Server in Deutschland und danach OpenAI oder Google. Käufe laufen über Apple und RevenueCat."
+    ]
+   ],
+   "teile": [
+    "verantwortlicher",
+    [
+     "Was an die KI geht",
+     "<p>Lässt du ein Outfit, ein Kleidungsstück oder deinen Farbtyp auswerten, schickt die App das Foto zur Auswertung. Im Chat schickt sie auch deine Nachrichten. Auf den Fotos kannst du selbst zu erkennen sein. Die App nutzt sie nicht, um dich zu identifizieren.</p>{ki}"
+    ],
+    "kamera",
+    [
+     "Daten auf deinem Gerät",
+     "<p>Outfit Checker speichert auf deinem Gerät:</p><ul><li>deinen Kleiderschrank mit Fotos und Beschreibungen</li><li>Outfits und Packlisten</li><li>Chats mit Fotos, Fragen und Antworten</li><li>deinen Farbtyp und Einstellungen</li></ul>{geraet}{loeschen}"
+    ],
+    "kauf",
+    "revenuecat",
+    "kontakt",
+    "rechte"
+   ]
+  },
+  "en": {
+   "stand": "Last updated: 1 January 2027",
+   "kurz": [
+    [
+     "What data?",
+     "Photos of you and your clothes, and your questions."
+    ],
+    [
+     "What for?",
+     "For style tips, colour type and wardrobe."
+    ],
+    [
+     "Who receives it?",
+     "My server in Germany and then OpenAI or Google. Purchases go through Apple and RevenueCat."
+    ]
+   ],
+   "teile": [
+    "verantwortlicher",
+    [
+     "What is sent to the AI",
+     "<p>When you have an outfit, a garment or your colour type analysed, the app sends the photo for analysis. In the chat it also sends your messages. You may be recognisable in the photos. The app does not use them to identify you.</p>{ki}"
+    ],
+    "kamera",
+    [
+     "Data on your device",
+     "<p>Outfit Checker stores the following on your device:</p><ul><li>your wardrobe with photos and descriptions</li><li>outfits and packing lists</li><li>chats with photos, questions and answers</li><li>your colour type and settings</li></ul>{geraet}{loeschen}"
+    ],
+    "kauf",
+    "revenuecat",
+    "kontakt",
+    "rechte"
+   ]
+  }
+ }
+}

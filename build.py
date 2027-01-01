@@ -66,7 +66,7 @@ def page(path, title, desc, main, lang="de", app=None, alternates=None, index=Tr
     out = ROOT / (path.strip("/") + "/index.html" if path.endswith("/") else path[1:]).lstrip("/")
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(html, encoding="utf-8")
-    print(path)
+    print(path, "  <-- OFFENE STELLE, noch nicht veröffentlichen" if "<mark>" in html else "")
 
 
 def nav(lang="de"):
@@ -74,10 +74,11 @@ def nav(lang="de"):
 
 
 def sections(parts, lang, produkt=""):
-    """parts: Name eines Bausteins oder [Überschrift, Text]. {lokal} und {loeschen} sind Textstücke."""
+    """parts: Name eines Bausteins oder [Überschrift, Text]. {name} fügt das Textstück "_name" ein."""
     parts = [TEXT[lang][p] if isinstance(p, str) else p for p in parts]
     html = "\n".join(f"<h2>{h}</h2>{t}" for h, t in parts)
-    for key, value in (("lokal", TEXT[lang]["_lokal"]), ("loeschen", TEXT[lang]["_loeschen"]), ("mail", MAIL), ("produkt", produkt)):
+    snippets = {k[1:]: v for k, v in TEXT[lang].items() if k.startswith("_")}
+    for key, value in {**snippets, "mail": MAIL, "produkt": produkt}.items():
         html = html.replace("{" + key + "}", value)
     return html
 

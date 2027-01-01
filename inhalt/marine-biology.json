@@ -1,0 +1,96 @@
+{
+ "faq": [
+  [
+   "Was erkennt die App?",
+   "Fische und andere Meerestiere. Deine Funde landen in deiner Galerie."
+  ],
+  [
+   "Kann ich mich auf das Ergebnis verlassen?",
+   "Eine KI kann sich irren. Ein helles, scharfes Foto aus der Nähe hilft. Verlass dich nicht auf die App, wenn es darum geht, ob ein Tier giftig oder essbar ist."
+  ],
+  [
+   "Brauche ich Internet?",
+   "Ja, für die Auswertung durch die KI. Was du gespeichert hast, kannst du auch ohne Internet ansehen."
+  ],
+  [
+   "Wie stelle ich meinen Kauf auf einem neuen Gerät wieder her?",
+   "Melde dich mit demselben Apple Account an, öffne in der App die Premium-Ansicht und tippe auf „Käufe wiederherstellen“."
+  ],
+  [
+   "Wie kündige ich mein Abo?",
+   "Öffne auf dem iPhone die Einstellungen, tippe auf deinen Namen und dann auf „Abonnements“. Dort kannst du kündigen."
+  ]
+ ],
+ "produkt": {
+  "de": "Premium",
+  "en": "Premium"
+ },
+ "privacy": {
+  "de": {
+   "stand": "Stand: 1. Januar 2027",
+   "kurz": [
+    [
+     "Welche Daten?",
+     "Dein Foto."
+    ],
+    [
+     "Wofür?",
+     "Damit die KI das Tier erkennt."
+    ],
+    [
+     "Wer bekommt sie?",
+     "Mein Server in Deutschland und danach OpenAI oder Google. Käufe laufen über Apple und RevenueCat."
+    ]
+   ],
+   "teile": [
+    "verantwortlicher",
+    [
+     "Was an die KI geht",
+     "<p>Willst du etwas erkennen lassen, schickt die App das Foto zur Auswertung. Deinen Standort sendet sie nicht.</p>{ki}"
+    ],
+    "kamera",
+    [
+     "Daten auf deinem Gerät",
+     "<p>Marine Biology speichert auf deinem Gerät:</p><ul><li>deine Galerie mit Fotos, Ergebnissen und Datum</li><li>Einstellungen und die Zahl deiner kostenlosen Scans</li></ul>{geraet}{loeschen}"
+    ],
+    "kauf",
+    "revenuecat",
+    "kontakt",
+    "rechte"
+   ]
+  },
+  "en": {
+   "stand": "Last updated: 1 January 2027",
+   "kurz": [
+    [
+     "What data?",
+     "Your photo."
+    ],
+    [
+     "What for?",
+     "So the AI can identify the animal."
+    ],
+    [
+     "Who receives it?",
+     "My server in Germany and then OpenAI or Google. Purchases go through Apple and RevenueCat."
+    ]
+   ],
+   "teile": [
+    "verantwortlicher",
+    [
+     "What is sent to the AI",
+     "<p>When you want something identified, the app sends the photo for analysis. It does not send your location.</p>{ki}"
+    ],
+    "kamera",
+    [
+     "Data on your device",
+     "<p>Marine Biology stores the following on your device:</p><ul><li>your gallery with photos, results and dates</li><li>settings and the number of your free scans</li></ul>{geraet}{loeschen}"
+    ],
+    "kauf",
+    "revenuecat",
+    "kontakt",
+    "rechte"
+   ]
+  }
+ }
+}
