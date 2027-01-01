@@ -1,0 +1,84 @@
+{
+ "faq": [
+  [
+   "Wie wird der Tageswert berechnet?",
+   "Jede Gewohnheit, die für heute geplant ist, zählt gleich viel. Hast du alle erledigt, stehen dort 100 %."
+  ],
+  [
+   "Welche Arten von Gewohnheiten gibt es?",
+   "Einfaches Abhaken, Gewohnheiten mit Timer und Gewohnheiten mit einer Menge."
+  ],
+  [
+   "Kann ich eine Gewohnheit nur an bestimmten Tagen einplanen?",
+   "Ja, du legst für jede Gewohnheit die Wochentage fest."
+  ],
+  [
+   "Gibt es Widgets?",
+   "Ja, für den Home-Bildschirm und den Sperrbildschirm."
+  ]
+ ],
+ "privacy": {
+  "de": {
+   "stand": "Stand: 1. Januar 2027",
+   "kurz": [
+    [
+     "Welche Daten?",
+     "Deine Gewohnheiten und was du erledigt hast. Alles bleibt auf deinem Gerät."
+    ],
+    [
+     "Wofür?",
+     "Für deinen Tageswert, die Widgets und Erinnerungen."
+    ],
+    [
+     "Wer bekommt sie?",
+     "Niemand. Die App arbeitet ohne Internet."
+    ]
+   ],
+   "teile": [
+    "verantwortlicher",
+    [
+     "Daten in der App",
+     "<p>Get 100% speichert auf deinem Gerät:</p><ul><li>deine Gewohnheiten mit Name, Symbol, Ziel und Wochentagen</li><li>was du an welchem Tag erledigt hast</li><li>den laufenden Timer</li><li>Einstellungen wie Farben, Schrift und Erinnerungen</li></ul><p>Die Widgets lesen dieselben Daten direkt auf deinem Gerät.</p>{lokal}{loeschen}"
+    ],
+    [
+     "Erinnerungen",
+     "<p>Wenn du es erlaubst, erinnert dich die App zur gewählten Uhrzeit. Die Mitteilungen entstehen direkt auf deinem Gerät. Du kannst sie jederzeit in den Einstellungen deines Geräts ausschalten.</p>"
+    ],
+    "appstore",
+    "kontakt",
+    "rechte"
+   ]
+  },
+  "en": {
+   "stand": "Last updated: 1 January 2027",
+   "kurz": [
+    [
+     "What data?",
+     "Your habits and what you have done. Everything stays on your device."
+    ],
+    [
+     "What for?",
+     "For your daily percentage, the widgets and reminders."
+    ],
+    [
+     "Who receives it?",
+     "Nobody. The app works without the internet."
+    ]
+   ],
+   "teile": [
+    "verantwortlicher",
+    [
+     "Data in the app",
+     "<p>Get 100% stores the following on your device:</p><ul><li>your habits with name, symbol, goal and weekdays</li><li>what you completed on which day</li><li>the running timer</li><li>settings such as colours, font and reminders</li></ul><p>The widgets read the same data directly on your device.</p>{lokal}{loeschen}"
+    ],
+    [
+     "Reminders",
+     "<p>If you allow it, the app reminds you at the time you choose. The notifications are created directly on your device. You can turn them off at any time in your device settings.</p>"
+    ],
+    "appstore",
+    "kontakt",
+    "rechte"
+   ]
+  }
+ }
+}

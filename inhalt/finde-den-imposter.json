@@ -1,0 +1,72 @@
+{
+ "faq": [
+  [
+   "Wie funktioniert das Spiel?",
+   "Alle sehen dasselbe Wort, nur der Imposter sieht etwas anderes oder gar nichts. Mit Fragen und Antworten findet ihr heraus, wer es ist."
+  ],
+  [
+   "Brauchen alle ein eigenes Handy?",
+   "Nein. Ein Gerät reicht, ihr gebt es einfach weiter."
+  ],
+  [
+   "Brauche ich Internet?",
+   "Nein, das Spiel läuft komplett offline."
+  ]
+ ],
+ "privacy": {
+  "de": {
+   "stand": "Stand: 1. Januar 2027",
+   "kurz": [
+    [
+     "Welche Daten?",
+     "Namen und Avatare der Mitspieler. Sie bleiben auf deinem Gerät."
+    ],
+    [
+     "Wofür?",
+     "Damit ihr sie nicht jedes Mal neu anlegen müsst."
+    ],
+    [
+     "Wer bekommt sie?",
+     "Niemand. Die App arbeitet ohne Internet."
+    ]
+   ],
+   "teile": [
+    "verantwortlicher",
+    [
+     "Daten in der App",
+     "<p>Finde den Imposter speichert auf deinem Gerät:</p><ul><li>die Profile der Mitspieler mit Name und Avatar</li><li>welches Profil deines ist</li></ul><p>Trägst du Namen von Mitspielern ein, bleiben auch diese nur auf deinem Gerät.</p>{lokal}{loeschen}"
+    ],
+    "appstore",
+    "kontakt",
+    "rechte"
+   ]
+  },
+  "en": {
+   "stand": "Last updated: 1 January 2027",
+   "kurz": [
+    [
+     "What data?",
+     "Names and avatars of the players. They stay on your device."
+    ],
+    [
+     "What for?",
+     "So you do not have to enter them every time."
+    ],
+    [
+     "Who receives it?",
+     "Nobody. The app works without the internet."
+    ]
+   ],
+   "teile": [
+    "verantwortlicher",
+    [
+     "Data in the app",
+     "<p>Finde den Imposter stores the following on your device:</p><ul><li>the players’ profiles with name and avatar</li><li>which profile is yours</li></ul><p>If you enter the names of other players, they stay on your device too.</p>{lokal}{loeschen}"
+    ],
+    "appstore",
+    "kontakt",
+    "rechte"
+   ]
+  }
+ }
+}

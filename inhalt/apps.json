@@ -163,12 +163,13 @@
  },
  {
   "id": 6793620781,
-  "slug": "skat-doppelkopf-romme",
+  "slug": "punkteblock",
   "name": "Skat, Doppelkopf, Rommé",
   "desc": "Der Punkteblock für den Spieleabend.",
   "color": "#4a4ce0",
   "group": "Spiele und Punktezähler",
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/25/07/b1/2507b1cb-d55c-198e-8276-e6002b0488dc/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg"
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/25/07/b1/2507b1cb-d55c-198e-8276-e6002b0488dc/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg",
+  "name_en": "Domino Score Keeper"
  },
  {
   "id": 6756187096,

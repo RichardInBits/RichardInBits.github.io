@@ -1,0 +1,88 @@
+{
+ "faq": [
+  [
+   "Wie mache ich einen Screenshot?",
+   "Drück ⌘ + U und wähle den Bereich aus. Du kannst auch ein Bild in die App ziehen."
+  ],
+  [
+   "Wie entferne ich das Wasserzeichen?",
+   "Das geht mit Capuchin Pro. Dort kannst du auch dein eigenes Logo einsetzen."
+  ],
+  [
+   "Wie stelle ich Pro auf einem neuen Mac wieder her?",
+   "Melde dich mit demselben Apple Account an, öffne in der App die Pro-Ansicht und klicke auf „Käufe wiederherstellen“."
+  ],
+  [
+   "Wie kündige ich mein Abo?",
+   "Öffne den App Store, klicke unten links auf deinen Namen und dann auf „Accounteinstellungen“. Bei „Abos“ klickst du auf „Verwalten“."
+  ]
+ ],
+ "privacy": {
+  "de": {
+   "stand": "Stand: 1. Januar 2027",
+   "kurz": [
+    [
+     "Welche Daten?",
+     "Deine Einstellungen und dein Logo. Sie bleiben auf deinem Mac."
+    ],
+    [
+     "Wofür?",
+     "Damit dein Stil beim nächsten Bild erhalten bleibt."
+    ],
+    [
+     "Wer bekommt sie?",
+     "Niemand. Nur Käufe laufen über Apple."
+    ]
+   ],
+   "teile": [
+    "verantwortlicher",
+    [
+     "Daten in der App",
+     "<p>Capuchin speichert auf deinem Gerät:</p><ul><li>deinen Stil, zum Beispiel Hintergrund, Abstand und Schatten</li><li>dein Logo oder Wasserzeichen, wenn du eines einsetzt</li><li>Einstellungen wie Exportformat und Tastenkürzel</li></ul>{lokal}{loeschen}"
+    ],
+    [
+     "Screenshots und Bilder",
+     "<p>Die App bearbeitet Screenshots und Bilder nur auf deinem Mac. Sie nimmt den Bildschirm nur auf, wenn du es auslöst. Die Datei des Screenshots löscht sie, sobald das Bild geladen ist. Beim Exportieren kann eine Zwischendatei im temporären Ordner liegen, den macOS selbst aufräumt. Wo du fertige Bilder speicherst und mit wem du sie teilst, entscheidest du.</p>"
+    ],
+    "kauf",
+    "kontakt",
+    "rechte"
+   ]
+  },
+  "en": {
+   "stand": "Last updated: 1 January 2027",
+   "kurz": [
+    [
+     "What data?",
+     "Your settings and your logo. They stay on your Mac."
+    ],
+    [
+     "What for?",
+     "So your style is kept for the next image."
+    ],
+    [
+     "Who receives it?",
+     "Nobody. Only purchases go through Apple."
+    ]
+   ],
+   "teile": [
+    "verantwortlicher",
+    [
+     "Data in the app",
+     "<p>Capuchin stores the following on your device:</p><ul><li>your style, for example background, padding and shadow</li><li>your logo or watermark, if you use one</li><li>settings such as export format and keyboard shortcut</li></ul>{lokal}{loeschen}"
+    ],
+    [
+     "Screenshots and images",
+     "<p>The app edits screenshots and images only on your Mac. It captures the screen only when you trigger it. It deletes the screenshot file as soon as the image is loaded. When exporting, an intermediate file may be kept in the temporary folder, which macOS cleans up itself. You decide where to save finished images and who to share them with.</p>"
+    ],
+    "kauf",
+    "kontakt",
+    "rechte"
+   ]
+  }
+ },
+ "produkt": {
+  "de": "Capuchin Pro",
+  "en": "Capuchin Pro"
+ }
+}

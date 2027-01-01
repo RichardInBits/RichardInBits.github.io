@@ -1,0 +1,72 @@
+{
+ "faq": [
+  [
+   "Für welche Spiele eignet sich Tally Board?",
+   "Für alle Spiele, bei denen ihr Punkte oder Siege zählt, also Brettspiele, Kartenspiele und auch kooperative Spiele."
+  ],
+  [
+   "Kann ich eine Liste an mein Spiel anpassen?",
+   "Ja. Du wählst Farbe und Symbol, und jeder Spieler bekommt eine eigene Figur."
+  ],
+  [
+   "Wo liegen meine Spiele?",
+   "Nur auf deinem Gerät. Ein Konto brauchst du nicht."
+  ]
+ ],
+ "privacy": {
+  "de": {
+   "stand": "Stand: 1. Januar 2027",
+   "kurz": [
+    [
+     "Welche Daten?",
+     "Deine Spiele, Spieler und Punkte. Sie bleiben auf deinem Gerät."
+    ],
+    [
+     "Wofür?",
+     "Damit du Punkte und Siege festhalten kannst."
+    ],
+    [
+     "Wer bekommt sie?",
+     "Niemand. Die App arbeitet ohne Internet."
+    ]
+   ],
+   "teile": [
+    "verantwortlicher",
+    [
+     "Daten in der App",
+     "<p>Tally Board speichert auf deinem Gerät:</p><ul><li>deine Spiele mit Name, Farbe, Symbol, Datum und Kommentar</li><li>Spieler mit Name, Figur, Punkten und Siegen</li></ul><p>Trägst du Namen von Mitspielern ein, bleiben auch diese nur auf deinem Gerät.</p>{lokal}{loeschen}"
+    ],
+    "appstore",
+    "kontakt",
+    "rechte"
+   ]
+  },
+  "en": {
+   "stand": "Last updated: 1 January 2027",
+   "kurz": [
+    [
+     "What data?",
+     "Your games, players and scores. They stay on your device."
+    ],
+    [
+     "What for?",
+     "So you can keep track of scores and wins."
+    ],
+    [
+     "Who receives it?",
+     "Nobody. The app works without the internet."
+    ]
+   ],
+   "teile": [
+    "verantwortlicher",
+    [
+     "Data in the app",
+     "<p>Tally Board stores the following on your device:</p><ul><li>your games with name, colour, symbol, date and comment</li><li>players with name, figure, scores and wins</li></ul><p>If you enter the names of other players, they stay on your device too.</p>{lokal}{loeschen}"
+    ],
+    "appstore",
+    "kontakt",
+    "rechte"
+   ]
+  }
+ }
+}

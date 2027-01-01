@@ -73,9 +73,13 @@ def nav(lang="de"):
     return f'<nav><a href="/">{"Alle Apps" if lang == "de" else "All apps"}</a><span>Richard Schörner</span></nav>'
 
 
-def sections(parts, lang):
+def sections(parts, lang, produkt=""):
+    """parts: Name eines Bausteins oder [Überschrift, Text]. {lokal} und {loeschen} sind Textstücke."""
     parts = [TEXT[lang][p] if isinstance(p, str) else p for p in parts]
-    return "\n".join(f"<h2>{h}</h2>{t.replace('{mail}', MAIL)}" for h, t in parts)
+    html = "\n".join(f"<h2>{h}</h2>{t}" for h, t in parts)
+    for key, value in (("lokal", TEXT[lang]["_lokal"]), ("loeschen", TEXT[lang]["_loeschen"]), ("mail", MAIL), ("produkt", produkt)):
+        html = html.replace("{" + key + "}", value)
+    return html
 
 
 def home(ready):
@@ -105,13 +109,14 @@ def app_pages(app, data):
          f'<h2>Datenschutz</h2><p><a href="{urls["de"]}">Datenschutzerklärung</a><br><a href="{urls["en"]}" hreflang="en" lang="en">Privacy policy (English)</a></p></div></main>', app=app)
     for lang, title in (("de", "Datenschutz"), ("en", "Privacy policy")):
         p = data["privacy"][lang]
+        shown = app["name"] if lang == "de" else app.get("name_en", app["name"])
         switch = "".join(f'<a href="{urls[l]}" hreflang="{l}" lang="{l}"{" aria-current=true" if l == lang else ""}>{t}</a>'
                          for l, t in (("de", "Deutsch"), ("en", "English")))
         short = "".join(f"<div><dt>{q}</dt><dd>{t}</dd></div>" for q, t in p["kurz"])
-        page(urls[lang], f"{title}: {app['name']}", f"{title}: {app['name']}",
-             f'<main><div class="full">{nav(lang)}<div class="head"><a class="from" href="/{slug}/">{icon(app)}{name}</a>'
+        page(urls[lang], f"{title}: {shown}", f"{title}: {shown}",
+             f'<main><div class="full">{nav(lang)}<div class="head"><a class="from" href="/{slug}/">{icon(app)}{escape(shown)}</a>'
              f'<h1>{title}</h1><p class="lang">{switch}</p></div></div>'
-             f'<div class="body"><div class="q"><dl>{short}</dl></div>{sections(p["teile"], lang)}<p class="note">{p["stand"]}</p></div></main>',
+             f'<div class="body"><div class="q"><dl>{short}</dl></div>{sections(p["teile"], lang, data.get("produkt", {}).get(lang, ""))}<p class="note">{p["stand"]}</p></div></main>',
              lang, app, urls)
 
 

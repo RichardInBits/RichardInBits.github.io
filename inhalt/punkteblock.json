@@ -1,0 +1,84 @@
+{
+ "faq": [
+  [
+   "Welche Spiele kann ich zählen?",
+   "Es gibt Vorlagen für Karten-, Würfel- und Brettspiele, zum Beispiel Skat, Doppelkopf, Rommé, Schafkopf, Canasta, Mau-Mau und Domino."
+  ],
+  [
+   "Kann ich die Regeln anpassen?",
+   "Ja, vor dem Start. Du kannst zum Beispiel die Zielpunktzahl ändern oder festlegen, ob viele oder wenige Punkte gewinnen."
+  ],
+  [
+   "Brauche ich Internet?",
+   "Nein. Zum Zählen brauchst du weder Internet noch eine Anmeldung."
+  ],
+  [
+   "Was kostet die App?",
+   "Nichts, alle Funktionen sind kostenlos. Wenn du magst, kannst du die Entwicklung freiwillig unterstützen."
+  ]
+ ],
+ "privacy": {
+  "de": {
+   "stand": "Stand: 1. Januar 2027",
+   "kurz": [
+    [
+     "Welche Daten?",
+     "Spieler, Punkte und Einstellungen. Sie bleiben auf deinem Gerät."
+    ],
+    [
+     "Wofür?",
+     "Zum Zählen und für den Spielverlauf."
+    ],
+    [
+     "Wer bekommt sie?",
+     "Niemand. Nur eine freiwillige Unterstützung läuft über Apple."
+    ]
+   ],
+   "teile": [
+    "verantwortlicher",
+    [
+     "Daten in der App",
+     "<p>Die App speichert auf deinem Gerät:</p><ul><li>deine Spiele mit Datum, Runden, Punkten und Gewinner</li><li>Spieler mit Name, Farbe und Symbol</li><li>eigene Vorlagen und Einstellungen</li></ul><p>Trägst du Namen von Mitspielern ein, bleiben auch diese nur auf deinem Gerät.</p>{lokal}{loeschen}"
+    ],
+    [
+     "Ergebnis als Bild",
+     "<p>Du kannst das Ergebnis als Bild in deinen Fotos speichern. Dafür fragt die App nach der Erlaubnis, Fotos hinzuzufügen. Deine vorhandenen Fotos kann sie damit nicht sehen. Teilst du das Bild, entscheidest du selbst, wer es bekommt.</p>"
+    ],
+    "trinkgeld",
+    "kontakt",
+    "rechte"
+   ]
+  },
+  "en": {
+   "stand": "Last updated: 1 January 2027",
+   "kurz": [
+    [
+     "What data?",
+     "Players, scores and settings. They stay on your device."
+    ],
+    [
+     "What for?",
+     "For keeping score and for your game history."
+    ],
+    [
+     "Who receives it?",
+     "Nobody. Only voluntary support goes through Apple."
+    ]
+   ],
+   "teile": [
+    "verantwortlicher",
+    [
+     "Data in the app",
+     "<p>The app stores the following on your device:</p><ul><li>your games with date, rounds, scores and winner</li><li>players with name, colour and symbol</li><li>your own templates and settings</li></ul><p>If you enter the names of other players, they stay on your device too.</p>{lokal}{loeschen}"
+    ],
+    [
+     "Saving the result as a picture",
+     "<p>You can save the result as a picture to your photos. The app asks for permission to add photos. This does not let it see your existing photos. If you share the picture, you decide who receives it.</p>"
+    ],
+    "trinkgeld",
+    "kontakt",
+    "rechte"
+   ]
+  }
+ }
+}

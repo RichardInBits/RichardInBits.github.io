@@ -1,0 +1,84 @@
+{
+ "faq": [
+  [
+   "Wie startet der Timer automatisch?",
+   "Du legst in der Kurzbefehle-App von Apple zwei Automationen an: eine startet den Timer beim Öffnen einer App, die andere stoppt ihn beim Schließen. Die Anleitung in der App führt dich durch die Schritte."
+  ],
+  [
+   "Kann ich den Timer auch von Hand starten?",
+   "Ja, du kannst ihn jederzeit selbst starten und stoppen."
+  ],
+  [
+   "Wie weit reicht der Verlauf zurück?",
+   "Sieben Tage. Ältere Einträge löscht die App automatisch."
+  ],
+  [
+   "Sieht die App, was ich mir anschaue?",
+   "Nein. Sie speichert nur, wann der Timer gestartet und gestoppt wurde."
+  ]
+ ],
+ "privacy": {
+  "de": {
+   "stand": "Stand: 1. Januar 2027",
+   "kurz": [
+    [
+     "Welche Daten?",
+     "Wann der Timer lief, für höchstens sieben Tage. Alles bleibt auf deinem Gerät."
+    ],
+    [
+     "Wofür?",
+     "Für deine Tages- und Wochenübersicht."
+    ],
+    [
+     "Wer bekommt sie?",
+     "Niemand. Die App arbeitet ohne Internet."
+    ]
+   ],
+   "teile": [
+    "verantwortlicher",
+    [
+     "Daten in der App",
+     "<p>Social Media Timer speichert auf deinem Gerät:</p><ul><li>Start und Ende jeder Sitzung, für sieben Tage</li><li>ob gerade eine Sitzung läuft</li><li>deine Einstellungen für Erinnerungen</li></ul><p>Die App speichert nicht, welche App du benutzt oder was du dort ansiehst. Die Automationen richtest du in der Kurzbefehle-App von Apple ein. Sie geben nur das Signal zum Starten oder Stoppen.</p>{lokal}{loeschen}"
+    ],
+    [
+     "Mitteilungen und Alarm",
+     "<p>Wenn du es erlaubst, erinnert dich die App mit einer Mitteilung oder einem Alarm. Beides entsteht direkt auf deinem Gerät, ebenso die Anzeige auf dem Sperrbildschirm und die Widgets. Die Erlaubnis kannst du jederzeit in den Einstellungen deines Geräts zurücknehmen.</p>"
+    ],
+    "appstore",
+    "kontakt",
+    "rechte"
+   ]
+  },
+  "en": {
+   "stand": "Last updated: 1 January 2027",
+   "kurz": [
+    [
+     "What data?",
+     "When the timer was running, for up to seven days. Everything stays on your device."
+    ],
+    [
+     "What for?",
+     "For your daily and weekly overview."
+    ],
+    [
+     "Who receives it?",
+     "Nobody. The app works without the internet."
+    ]
+   ],
+   "teile": [
+    "verantwortlicher",
+    [
+     "Data in the app",
+     "<p>Social Media Timer stores the following on your device:</p><ul><li>start and end of each session, for seven days</li><li>whether a session is running</li><li>your reminder settings</li></ul><p>The app does not store which app you use or what you look at there. You set up the automations in Apple’s Shortcuts app. They only send the signal to start or stop.</p>{lokal}{loeschen}"
+    ],
+    [
+     "Notifications and alarm",
+     "<p>If you allow it, the app reminds you with a notification or an alarm. Both are created directly on your device, as are the Lock Screen display and the widgets. You can withdraw the permission at any time in your device settings.</p>"
+    ],
+    "appstore",
+    "kontakt",
+    "rechte"
+   ]
+  }
+ }
+}
